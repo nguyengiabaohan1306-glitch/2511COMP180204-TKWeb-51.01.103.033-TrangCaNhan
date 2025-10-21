@@ -1,0 +1,28 @@
+.thanhngang{
+    width:100%;
+    height:50px;
+    background-color: #e2aec8;
+}
+.thanhngang ul{
+    margin:0;
+    padding:0;
+    list-style: none;
+    float:left;
+    justify-content: space-around;
+}
+.thanhngang ul li{
+    float:left;
+}
+.thanhngang ul li a{
+    text-decoration: none;
+    color:#7e2b8f;
+    padding:0 20px;
+    line-height: 50px;
+    border-right:3px solid #d37ddb;
+}
+.thanhngang ul li a:hover{
+    background-color: #bd6dbd;
+    color:#FFF;
+    line-height:50px;
+    border-bottom:5px solid rgb(218, 141, 173);
+}

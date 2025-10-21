@@ -1,0 +1,78 @@
+:root{
+    font-size: 1rem;
+    line-height: 1.5rem;
+    letter-spacing: 0.025rem;
+    font-family: sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+.container{
+    margin:0 auto;
+    max-width: 1536px;
+    padding:0 2rem;
+}
+.section__title{
+    font-size: 2rem;
+    line-height: 2.25rem;
+    font-weight: bold;
+    color:hsl(233,45%,20%);
+    text-transform: capitalize;
+}
+.section__description{
+    text-align: center;
+    max-width: 65ch;
+    color:hsl(215,16%,47%)
+}
+.aboutMe__section{
+    margin: 140px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 1660px;
+}
+.aboutMe__container{
+    width: 70%;
+    padding:3rem;
+    background-color: hsla(233,73%,59%,0.1);
+    border-radius: 3rem;
+    margin:auto
+}
+.aboutMe__content_container{
+    display:flex;
+    flex-direction: column;
+    gap: 0.25px;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    border-radius: 3rem;
+}
+a{
+    text-decoration: none;
+}
+.CTA{
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    max-width: 90%;
+}
+.CTA a{
+        padding: 12px 12px;
+        width: 240px;
+        max-width: 80%;
+        border-radius:8px;
+        cursor: pointer;
+        text-align: center;
+        font-weight: 600;
+    }
+.primaryButton{
+    color:white;
+    background-color: hsl(233,73%,59%);
+    box-shadow: 0 3px 6px -1px hsla(233,45%,20%,0.2), 0 1px 2px hsla(234,56%,51%,0.5);
+}
+.primaryButton:hover{
+        background-color: hsl(234,56%,51%);
+        box-shadow: 0 4px 8px hsla(234,56%,51%,0.2), 0 2px 4px hsla(234,56%,51%,0.5);
+
+    }
